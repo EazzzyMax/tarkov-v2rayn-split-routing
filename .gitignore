@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+*.db
+*.db-shm
+*.db-wal
+guiNConfig.json
+config.json
+binConfigs/
+guiConfigs/
+artifacts/

@@ -1,0 +1,105 @@
+[
+  {
+    "outboundTag": "direct",
+    "process": [
+      "BsgLauncher.exe",
+      "EscapeFromTarkov.exe",
+      "EscapeFromTarkov_BE.exe",
+      "BEService_x64.exe",
+      "BEService.exe",
+      "UnityCrashHandler64.exe"
+    ],
+    "enabled": true,
+    "remarks": "Tarkov, BSG Launcher и BattlEye напрямую"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "domain:escapefromtarkov.com",
+      "domain:escapefromtarkov.ru",
+      "domain:battlestategames.com",
+      "domain:battlestategames.ru",
+      "domain:tarkov.com",
+      "domain:tarkov.ru"
+    ],
+    "enabled": true,
+    "remarks": "Домены Tarkov и Battlestate Games напрямую"
+  },
+  {
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:private"
+    ],
+    "enabled": true,
+    "remarks": "Локальные сети напрямую"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:private"
+    ],
+    "enabled": true,
+    "remarks": "Локальные домены напрямую"
+  },
+  {
+    "outboundTag": "direct",
+    "protocol": [
+      "bittorrent"
+    ],
+    "enabled": true,
+    "remarks": "BitTorrent напрямую"
+  },
+  {
+    "outboundTag": "block",
+    "domain": [
+      "geosite:category-ads-all"
+    ],
+    "enabled": true,
+    "remarks": "Блокировка рекламы"
+  },
+  {
+    "outboundTag": "proxy",
+    "process": [
+      "Telegram.exe",
+      "Discord.exe",
+      "DiscordCanary.exe",
+      "DiscordPTB.exe",
+      "ChatGPT.exe",
+      "raidex.exe"
+    ],
+    "enabled": true,
+    "remarks": "Telegram, Discord, ChatGPT и Raidex через VPN"
+  },
+  {
+    "outboundTag": "proxy",
+    "domain": [
+      "domain:telegram.org",
+      "domain:telegram.me",
+      "domain:t.me",
+      "domain:telegra.ph",
+      "domain:discord.com",
+      "domain:discord.gg",
+      "domain:discordapp.com",
+      "domain:discordapp.net",
+      "domain:discord.media",
+      "domain:discordcdn.com",
+      "domain:chatgpt.com",
+      "domain:openai.com",
+      "domain:auth.openai.com",
+      "domain:oaistatic.com",
+      "domain:oaiusercontent.com",
+      "domain:ws.chatgpt.com",
+      "domain:challenges.cloudflare.com",
+      "domain:workos.com",
+      "domain:workoscdn.com"
+    ],
+    "enabled": true,
+    "remarks": "Домены Telegram, Discord и OpenAI через VPN"
+  },
+  {
+    "outboundTag": "direct",
+    "port": "0-65535",
+    "enabled": true,
+    "remarks": "Всё остальное напрямую"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "version": "TTS1",
+  "routingItems": [
+    {
+      "remarks": "Tarkov Split Standard",
+      "domainStrategy": "IPOnDemand",
+      "url": "https://raw.githubusercontent.com/EazzzyMax/tarkov-v2rayn-split-routing/main/routes/tarkov-split-standard.json"
+    },
+    {
+      "remarks": "Tarkov Split RunetFreedom",
+      "domainStrategy": "IPOnDemand",
+      "url": "https://raw.githubusercontent.com/EazzzyMax/tarkov-v2rayn-split-routing/main/routes/tarkov-split-runetfreedom.json"
+    }
+  ]
+}
